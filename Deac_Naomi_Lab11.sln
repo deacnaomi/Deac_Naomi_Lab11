@@ -1,0 +1,33 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36518.9 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "WebAPI", "WebAPI\WebAPI.csproj", "{67310832-AE83-4872-8F07-EB447AAB5744}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Deac_Naomi_Lab11", "Deac_Naomi_Lab11\Deac_Naomi_Lab11.csproj", "{30294D8D-F433-4360-8AF6-18D415319E8D}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{67310832-AE83-4872-8F07-EB447AAB5744}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{67310832-AE83-4872-8F07-EB447AAB5744}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{67310832-AE83-4872-8F07-EB447AAB5744}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{67310832-AE83-4872-8F07-EB447AAB5744}.Release|Any CPU.Build.0 = Release|Any CPU
+		{30294D8D-F433-4360-8AF6-18D415319E8D}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{30294D8D-F433-4360-8AF6-18D415319E8D}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{30294D8D-F433-4360-8AF6-18D415319E8D}.Debug|Any CPU.Deploy.0 = Debug|Any CPU
+		{30294D8D-F433-4360-8AF6-18D415319E8D}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{30294D8D-F433-4360-8AF6-18D415319E8D}.Release|Any CPU.Build.0 = Release|Any CPU
+		{30294D8D-F433-4360-8AF6-18D415319E8D}.Release|Any CPU.Deploy.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {AD6ACA1D-22AD-4306-B672-14757644F5EA}
+	EndGlobalSection
+EndGlobal
